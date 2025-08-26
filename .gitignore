@@ -43,6 +43,6 @@ next-env.d.ts
 /public/uploads/*
 
 # Built Workers, since they need to be built locally for the user's environment
-/build-workers/meta.json
-/build-workers/casualWorker.js
-/build-workers/rankedWorker.js
+/builtWorkers/meta.json
+/buildWorkers/casualWorker.js
+/buildWorkers/rankedWorker.js
